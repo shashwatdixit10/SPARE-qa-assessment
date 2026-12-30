@@ -1,0 +1,15 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Generated test results and reports
+results/
+test-results/
+playwright-report/
+
+# Browser authentication state
+playwright/.auth/
